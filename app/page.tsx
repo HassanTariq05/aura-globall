@@ -35,12 +35,12 @@ export default function HomePage() {
           <div className="text-center">
             <h1 className="text-5xl md:text-6xl font-serif font-black text-gray-900 mb-6">
               Empowering Your{" "}
-              <span className="text-[rgb(51,72,102)]">Financial Future</span>
+              <span className="text-[rgb(51,72,102)]">Career Journey</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto font-sans">
-              Tailored investment strategies for discerning investors.
-              Experience professional portfolio management with expertise,
-              transparency, and unwavering trust.
+              Tailored job consultancy solutions for ambitious professionals.
+              Connect with top employers and discover opportunities with
+              guidance, transparency, and unwavering support.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/consultation">
@@ -75,17 +75,19 @@ export default function HomePage() {
                 Who We Are
               </h2>
               <p className="text-lg text-gray-600 mb-6 font-sans leading-relaxed">
-                At PMS Investment Services, we understand that your wealth
-                deserves a careful and strategic approach. With over two decades
-                of experience in portfolio management, we've built our
-                reputation on delivering exceptional results for high-net-worth
-                individuals and institutional clients.
-              </p>
-              <p className="text-lg text-gray-600 mb-8 font-sans leading-relaxed">
-                Our team of seasoned investment professionals combines deep
-                market knowledge with cutting-edge analytical tools to create
-                personalized investment strategies that align with your
-                financial goals and risk tolerance.
+                AGR Services began with a simple yet powerful vision: to connect
+                the right talent with the right opportunities. What started as a
+                boutique agency serving a select group of clients has evolved
+                into a trusted recruitment partner for businesses across
+                industries. Our journey has been defined by successful
+                placements, strong ethical standards, and a relentless focus on
+                client and candidate success. Through changing job markets,
+                evolving industry demands, and economic shifts, we have remained
+                committed to delivering reliable and effective hiring solutions.
+                Today, we have supported hundreds of organizations and helped
+                countless professionals advance their careers. Every client we
+                serve receives personalized attention and tailored recruitment
+                strategies designed to meet their unique hiring needs.
               </p>
               <div className="flex items-center space-x-8">
                 <div className="text-center">
@@ -98,18 +100,18 @@ export default function HomePage() {
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-serif font-black text-[rgb(51,72,102)]">
-                    ₹500Cr+
+                    1000+
                   </div>
                   <div className="text-sm text-gray-600 font-sans">
-                    Assets Under Management
+                    Successful Placements
                   </div>
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-serif font-black text-[rgb(51,72,102)]">
-                    200+
+                    95%
                   </div>
                   <div className="text-sm text-gray-600 font-sans">
-                    Satisfied Clients
+                    Client Satisfaction Rate
                   </div>
                 </div>
               </div>
@@ -130,61 +132,63 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Why Choose Our PMS?
+              Why Choose AGR?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              We offer more than just investment management – we provide a
-              comprehensive wealth management experience.
+              Our mission is to guide your talent toward its true destination.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
-              <CardHeader className="text-center pb-4">
-                <div className="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Shield className="h-8 w-8 text-[rgb(51,72,102)]" />
-                </div>
-                <CardTitle className="text-xl font-serif font-bold">
-                  Risk Management
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600 font-sans text-center">
-                  Advanced risk assessment and mitigation strategies to protect
-                  your wealth while maximizing growth potential.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
-              <CardHeader className="text-center pb-4">
-                <div className="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <TrendingUp className="h-8 w-8 text-amber-600" />
-                </div>
-                <CardTitle className="text-xl font-serif font-bold">
-                  Performance Excellence
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600 font-sans text-center">
-                  Consistent outperformance through disciplined investment
-                  processes and market expertise.
-                </p>
-              </CardContent>
-            </Card>
-
+            {/* Talent Matching */}
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
               <CardHeader className="text-center pb-4">
                 <div className="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="h-8 w-8 text-[rgb(51,72,102)]" />
                 </div>
                 <CardTitle className="text-xl font-serif font-bold">
-                  Personalized Service
+                  Talent Matching
                 </CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 font-sans text-center">
-                  Dedicated relationship managers providing personalized
-                  attention and regular portfolio reviews.
+                  We connect qualified candidates with the right opportunities,
+                  ensuring a perfect fit for both employers and job seekers.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Career Guidance */}
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+              <CardHeader className="text-center pb-4">
+                <div className="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <TrendingUp className="h-8 w-8 text-amber-600" />
+                </div>
+                <CardTitle className="text-xl font-serif font-bold">
+                  Career Guidance
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-gray-600 font-sans text-center">
+                  Personalized support for job seekers, from resume optimization
+                  to interview preparation and professional growth strategies.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Employer Support */}
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+              <CardHeader className="text-center pb-4">
+                <div className="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Shield className="h-8 w-8 text-[rgb(51,72,102)]" />
+                </div>
+                <CardTitle className="text-xl font-serif font-bold">
+                  Employer Support
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-gray-600 font-sans text-center">
+                  Assistance for companies in sourcing top talent, conducting
+                  assessments, and building high-performing teams efficiently.
                 </p>
               </CardContent>
             </Card>
@@ -192,16 +196,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Investment Philosophy */}
       <section id="philosophy" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Our Investment Philosophy
+              Our Recruitment Philosophy
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              We believe in transparency, integrity, and dedication to your
-              financial success.
+              We believe in transparency, integrity, and dedication to
+              connecting talent with opportunity.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -211,11 +214,11 @@ export default function HomePage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Research-Driven Approach
+                      Candidate-Centric Approach
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      Comprehensive fundamental and technical analysis guides
-                      every investment decision.
+                      We prioritize understanding each candidate’s skills,
+                      aspirations, and career goals to ensure the right fit.
                     </p>
                   </div>
                 </div>
@@ -223,11 +226,11 @@ export default function HomePage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Long-term Value Creation
+                      Employer Alignment
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      Focus on sustainable growth and wealth preservation over
-                      market cycles.
+                      We work closely with companies to understand culture, role
+                      requirements, and team dynamics for optimal hiring.
                     </p>
                   </div>
                 </div>
@@ -235,11 +238,11 @@ export default function HomePage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Diversification Strategy
+                      Strategic Talent Solutions
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      Balanced portfolios across asset classes, sectors, and
-                      geographies.
+                      From screening and assessments to placement and
+                      onboarding, we provide end-to-end recruitment solutions.
                     </p>
                   </div>
                 </div>
@@ -250,8 +253,9 @@ export default function HomePage() {
                       Transparent Communication
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      Regular reporting and open dialogue about portfolio
-                      performance and strategy.
+                      Regular updates and open dialogue with both candidates and
+                      employers to ensure clarity and trust throughout the
+                      hiring process.
                     </p>
                   </div>
                 </div>
@@ -268,84 +272,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* How It Works */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              How It Works
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              Our streamlined process ensures a smooth onboarding and ongoing
-              management experience.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                1
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Initial Consultation
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Understand your financial goals, risk tolerance, and investment
-                preferences.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                2
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Strategy Development
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Create a customized investment strategy tailored to your
-                specific needs.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                3
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Portfolio Implementation
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Execute the investment strategy with careful attention to timing
-                and allocation.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                4
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Ongoing Management
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Regular monitoring, rebalancing, and reporting to ensure optimal
-                performance.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Client Testimonials */}
       <section id="testimonials" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Client Success Stories
+              Success Stories
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              Hear from our satisfied clients about their investment journey
-              with us.
+              Hear from candidates and employers who have achieved their goals
+              with our recruitment services.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Testimonial 1 */}
             <Card className="border-0 shadow-lg">
               <CardContent className="pt-6">
                 <div className="flex items-center mb-4">
@@ -357,9 +297,9 @@ export default function HomePage() {
                   ))}
                 </div>
                 <p className="text-gray-600 font-sans mb-4 italic">
-                  "Working with PMS has transformed my investment strategy.
-                  Their expertise is unparalleled, and the returns have exceeded
-                  my expectations consistently."
+                  "Thanks to their guidance, I secured a great job overseas
+                  within a few weeks. The process was smooth and very
+                  professional."
                 </p>
                 <div className="flex items-center">
                   <img
@@ -369,16 +309,17 @@ export default function HomePage() {
                   />
                   <div>
                     <div className="font-serif font-bold text-gray-900">
-                      Rajesh Kumar
+                      Ali Raza
                     </div>
                     <div className="text-sm text-gray-600 font-sans">
-                      Business Owner
+                      Electrical Technician
                     </div>
                   </div>
                 </div>
               </CardContent>
             </Card>
 
+            {/* Testimonial 2 */}
             <Card className="border-0 shadow-lg">
               <CardContent className="pt-6">
                 <div className="flex items-center mb-4">
@@ -390,9 +331,8 @@ export default function HomePage() {
                   ))}
                 </div>
                 <p className="text-gray-600 font-sans mb-4 italic">
-                  "The personalized attention and transparent communication make
-                  all the difference. I feel confident about my financial
-                  future."
+                  "Their team helped me improve my resume and prepared me for
+                  interviews. I finally landed a job that matches my skills."
                 </p>
                 <div className="flex items-center">
                   <img
@@ -402,16 +342,17 @@ export default function HomePage() {
                   />
                   <div>
                     <div className="font-serif font-bold text-gray-900">
-                      Priya Sharma
+                      Sara Khan
                     </div>
                     <div className="text-sm text-gray-600 font-sans">
-                      Senior Executive
+                      HR Executive
                     </div>
                   </div>
                 </div>
               </CardContent>
             </Card>
 
+            {/* Testimonial 3 */}
             <Card className="border-0 shadow-lg">
               <CardContent className="pt-6">
                 <div className="flex items-center mb-4">
@@ -423,8 +364,8 @@ export default function HomePage() {
                   ))}
                 </div>
                 <p className="text-gray-600 font-sans mb-4 italic">
-                  "Their risk management approach protected my portfolio during
-                  market volatility while still delivering strong returns."
+                  "We were able to hire skilled candidates quickly through their
+                  agency. Their process is efficient and highly reliable."
                 </p>
                 <div className="flex items-center">
                   <img
@@ -434,10 +375,10 @@ export default function HomePage() {
                   />
                   <div>
                     <div className="font-serif font-bold text-gray-900">
-                      Amit Patel
+                      Ahmed Malik
                     </div>
                     <div className="text-sm text-gray-600 font-sans">
-                      Entrepreneur
+                      Business Owner
                     </div>
                   </div>
                 </div>
@@ -447,273 +388,24 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Plans & Fees */}
-      <section id="pricing" className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Plans & Fees Overview
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              Transparent pricing structure designed to align our success with
-              yours.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card className="border-2 border-gray-200 hover:border-cyan-600 transition-colors">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl font-serif font-bold">
-                  Essential
-                </CardTitle>
-                <CardDescription className="font-sans">
-                  For growing portfolios
-                </CardDescription>
-                <div className="text-4xl font-serif font-black text-[rgb(51,72,102)] mt-4">
-                  2.5%
-                </div>
-                <div className="text-sm text-gray-600 font-sans">
-                  Annual management fee
-                </div>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-3 font-sans">
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Minimum investment: ₹25 Lakhs
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Quarterly portfolio reviews
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Online portfolio access
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Email support
-                  </li>
-                </ul>
-                <Button className="w-full mt-6 bg-cyan-600 hover:bg-cyan-700">
-                  Get Started
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 border-cyan-600 relative">
-              <Badge className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-amber-500">
-                Most Popular
-              </Badge>
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl font-serif font-bold">
-                  Premium
-                </CardTitle>
-                <CardDescription className="font-sans">
-                  For serious investors
-                </CardDescription>
-                <div className="text-4xl font-serif font-black text-[rgb(51,72,102)] mt-4">
-                  2.0%
-                </div>
-                <div className="text-sm text-gray-600 font-sans">
-                  Annual management fee
-                </div>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-3 font-sans">
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Minimum investment: ₹50 Lakhs
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Monthly portfolio reviews
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Dedicated relationship manager
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Priority phone support
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Tax optimization strategies
-                  </li>
-                </ul>
-                <Button className="w-full mt-6 bg-cyan-600 hover:bg-cyan-700">
-                  Get Started
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 border-gray-200 hover:border-cyan-600 transition-colors">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl font-serif font-bold">
-                  Elite
-                </CardTitle>
-                <CardDescription className="font-sans">
-                  For high net worth individuals
-                </CardDescription>
-                <div className="text-4xl font-serif font-black text-[rgb(51,72,102)] mt-4">
-                  1.5%
-                </div>
-                <div className="text-sm text-gray-600 font-sans">
-                  Annual management fee
-                </div>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-3 font-sans">
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Minimum investment: ₹1 Crore
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Weekly portfolio monitoring
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Senior portfolio manager
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    24/7 concierge support
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Estate planning assistance
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="h-5 w-5 text-[rgb(51,72,102)] mr-2" />
-                    Alternative investments access
-                  </li>
-                </ul>
-                <Button className="w-full mt-6 bg-cyan-600 hover:bg-cyan-700">
-                  Get Started
-                </Button>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* FAQs */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Frequently Asked Questions
-            </h2>
-            <p className="text-xl text-gray-600 font-sans">
-              Get answers to common questions about our portfolio management
-              services.
-            </p>
-          </div>
-          <Accordion type="single" collapsible className="space-y-4">
-            <AccordionItem
-              value="item-1"
-              className="border border-gray-200 rounded-lg px-6"
-            >
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-[rgb(51,72,102)]">
-                What is the minimum investment amount?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                Our minimum investment varies by plan: ₹25 Lakhs for Essential,
-                ₹50 Lakhs for Premium, and ₹1 Crore for Elite. This ensures we
-                can provide the level of personalized service and
-                diversification that our clients deserve.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem
-              value="item-2"
-              className="border border-gray-200 rounded-lg px-6"
-            >
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-[rgb(51,72,102)]">
-                How often will I receive portfolio updates?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                Update frequency depends on your plan: Quarterly for Essential,
-                Monthly for Premium, and Weekly monitoring for Elite clients.
-                All clients have 24/7 online access to their portfolio
-                performance and can request updates anytime.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem
-              value="item-3"
-              className="border border-gray-200 rounded-lg px-6"
-            >
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-[rgb(51,72,102)]">
-                What types of investments do you focus on?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                We invest across a diversified range of asset classes including
-                equities, fixed income, commodities, and alternative
-                investments. Our approach is tailored to each client's risk
-                profile and investment objectives.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem
-              value="item-4"
-              className="border border-gray-200 rounded-lg px-6"
-            >
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-[rgb(51,72,102)]">
-                How do you ensure the security of my investments?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                We are registered with SEBI and follow all regulatory
-                guidelines. Your investments are held in your name with
-                qualified custodians, and we maintain comprehensive insurance
-                coverage. We also employ advanced cybersecurity measures to
-                protect your data.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem
-              value="item-5"
-              className="border border-gray-200 rounded-lg px-6"
-            >
-              <AccordionTrigger className="text-left font-serif font-bold text-gray-900 hover:text-[rgb(51,72,102)]">
-                Can I withdraw my investments anytime?
-              </AccordionTrigger>
-              <AccordionContent className="text-gray-600 font-sans">
-                Yes, you can request withdrawals at any time. Most withdrawals
-                are processed within 3-5 business days, though some alternative
-                investments may have longer redemption periods. We'll always
-                communicate any restrictions upfront.
-              </AccordionContent>
-            </AccordionItem>
-          </Accordion>
-        </div>
-      </section>
-
       {/* CTA Section */}
-      <section className="py-20 bg-cyan-600">
+      <section className="py-20 bg-[rgb(246,202,100)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">
-            Ready to Start Your Investment Journey?
+          <h2 className="text-4xl font-serif font-black text-black mb-4">
+            Ready to Elevate Your Hiring?
           </h2>
-          <p className="text-xl text-cyan-100 mb-8 font-sans">
-            Take the first step towards securing your financial future with our
-            expert portfolio management services.
+          <p className="text-xl text-black mb-8 font-sans">
+            Partner with our recruitment consultancy to attract top talent and
+            streamline your hiring process with tailored, expert solutions.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/consultation">
-              <Button
-                size="lg"
-                className="bg-white text-[rgb(51,72,102)] hover:bg-gray-100 px-8 py-4 text-lg font-sans"
-              >
-                Schedule a Consultation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </Link>
+          <Link href="/consultation">
             <Button
               size="lg"
-              variant="outline"
-              className="border-white text-white hover:bg-white hover:text-[rgb(51,72,102)] px-8 py-4 text-lg font-sans bg-transparent"
+              className="bg-black text-white hover:bg-gray-100 hover:text-black px-8 py-4 text-lg font-sans"
             >
-              Download Brochure
+              Schedule a Consultation
             </Button>
-          </div>
+          </Link>
         </div>
       </section>
 
@@ -730,43 +422,7 @@ export default function HomePage() {
                 complete transparency, and unwavering trust.
               </p>
             </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link
-                    href="/services/portfolio-management"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/wealth-planning"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/risk-assessment"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/tax-optimization"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
+
             <div>
               <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400 font-sans">
@@ -786,17 +442,10 @@ export default function HomePage() {
                     Our Team
                   </Link>
                 </li>
+
                 <li>
                   <Link
-                    href="/contact"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
+                    href="/consultation"
                     className="hover:text-[rgb(246,202,100)] transition-colors"
                   >
                     Contact
@@ -808,11 +457,50 @@ export default function HomePage() {
               <h4 className="text-lg font-serif font-bold mb-4">
                 Contact Info
               </h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info.auraglobalrec@gmail.com</p>
-                <p>📞 +92 310 0009574</p>
-                <p>
-                  📍 Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+              <div className="space-y-4 font-sans">
+                {/* Email */}
+                <p className="text-lg font-semibold text-white bg-cyan-600 rounded-md px-4 py-3 inline-block hover:bg-cyan-700 transition duration-300 shadow-md">
+                  📧{" "}
+                  <a
+                    href="mailto:info.auraglobalrec@gmail.com"
+                    className="underline"
+                  >
+                    info.auraglobalrec@gmail.com
+                  </a>
+                </p>
+
+                {/* Phone / Dialpad */}
+                <p className="text-lg font-semibold text-white bg-blue-500 rounded-md px-4 py-3 inline-block hover:bg-blue-600 transition duration-300 shadow-md">
+                  📞{" "}
+                  <a href="tel:+923100009574" className="underline">
+                    +92 310 0009574
+                  </a>
+                </p>
+
+                {/* WhatsApp */}
+                <p className="text-lg font-semibold text-white bg-teal-500 rounded-md px-4 py-3 inline-block hover:bg-teal-600 transition duration-300 shadow-md">
+                  💬{" "}
+                  <a
+                    href="https://wa.me/923100009574?text=Hi,%20I%20am%20interested%20in%20job%20consultancy%20services"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </p>
+
+                {/* Location */}
+                <p className="text-lg font-semibold text-white bg-blue-400 rounded-md px-4 py-3 inline-block hover:bg-blue-500 transition duration-300 shadow-md">
+                  📍{" "}
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=31.5204,74.3587"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+                  </a>
                 </p>
               </div>
             </div>

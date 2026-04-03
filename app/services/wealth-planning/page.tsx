@@ -35,7 +35,7 @@ export default function WealthPlanningPage() {
                 with comprehensive planning strategies.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button
                     size="lg"
                     className="bg-amber-500 hover:bg-amber-600 text-white px-8 py-4 text-lg"
@@ -44,7 +44,7 @@ export default function WealthPlanningPage() {
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </Link>
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button
                     size="lg"
                     variant="outline"
@@ -368,7 +368,7 @@ export default function WealthPlanningPage() {
             advisors today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact">
+            <Link href="/consultation">
               <Button
                 size="lg"
                 className="bg-white text-amber-500 hover:bg-gray-100 px-8 py-4 text-lg"
@@ -475,7 +475,7 @@ export default function WealthPlanningPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/contact" className="hover:text-white">
+                  <Link href="/consultation" className="hover:text-white">
                     Contact
                   </Link>
                 </li>

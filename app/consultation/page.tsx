@@ -36,10 +36,10 @@ export default function ConsultationPage() {
               <span className="text-[rgb(51,72,102)]">Consultation</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto font-sans">
-              Take the first step towards your financial goals. Book a
-              complimentary consultation with our expert advisors to discuss
-              your investment needs and explore how we can help you build
-              wealth.
+              Take the first step towards your next career opportunity. Book a
+              complimentary consultation with our recruitment experts to discuss
+              your skills, career goals, and discover how we can help you find
+              the right job.
             </p>
           </div>
         </div>
@@ -109,135 +109,8 @@ export default function ConsultationPage() {
                     />
                   </div>
 
-                  <div className="space-y-2">
-                    <Label htmlFor="investmentAmount" className="font-sans">
-                      Investment Amount Range
-                    </Label>
-                    <Select>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select investment range" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="25-50">
-                          ₹25 Lakhs - ₹50 Lakhs
-                        </SelectItem>
-                        <SelectItem value="50-100">
-                          ₹50 Lakhs - ₹1 Crore
-                        </SelectItem>
-                        <SelectItem value="100-250">
-                          ₹1 Crore - ₹2.5 Crores
-                        </SelectItem>
-                        <SelectItem value="250+">₹2.5 Crores+</SelectItem>
-                        <SelectItem value="discuss">
-                          Prefer to discuss
-                        </SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="services" className="font-sans">
-                      Services of Interest
-                    </Label>
-                    <Select>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select primary service" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="portfolio-management">
-                          Portfolio Management
-                        </SelectItem>
-                        <SelectItem value="wealth-planning">
-                          Wealth Planning
-                        </SelectItem>
-                        <SelectItem value="risk-assessment">
-                          Risk Assessment
-                        </SelectItem>
-                        <SelectItem value="tax-optimization">
-                          Tax Optimization
-                        </SelectItem>
-                        <SelectItem value="multiple">
-                          Multiple Services
-                        </SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="preferredTime" className="font-sans">
-                      Preferred Meeting Time
-                    </Label>
-                    <Select>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select preferred time" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="morning">
-                          Morning (9 AM - 12 PM)
-                        </SelectItem>
-                        <SelectItem value="afternoon">
-                          Afternoon (12 PM - 4 PM)
-                        </SelectItem>
-                        <SelectItem value="evening">
-                          Evening (4 PM - 7 PM)
-                        </SelectItem>
-                        <SelectItem value="flexible">Flexible</SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="meetingType" className="font-sans">
-                      Meeting Preference
-                    </Label>
-                    <Select>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select meeting type" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="in-person">
-                          In-Person (Mumbai Office)
-                        </SelectItem>
-                        <SelectItem value="video-call">Video Call</SelectItem>
-                        <SelectItem value="phone-call">Phone Call</SelectItem>
-                        <SelectItem value="no-preference">
-                          No Preference
-                        </SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="message" className="font-sans">
-                      Additional Information
-                    </Label>
-                    <Textarea
-                      id="message"
-                      placeholder="Tell us about your investment goals, current portfolio, or any specific questions you have..."
-                      rows={4}
-                    />
-                  </div>
-
-                  <div className="flex items-center space-x-2">
-                    <Checkbox id="terms" />
-                    <Label
-                      htmlFor="terms"
-                      className="text-sm font-sans text-gray-600"
-                    >
-                      I agree to the{" "}
-                      <Link
-                        href="/privacy"
-                        className="text-[rgb(51,72,102)] hover:underline"
-                      >
-                        Privacy Policy
-                      </Link>{" "}
-                      and consent to being contacted about PMS Investment
-                      Services.
-                    </Label>
-                  </div>
-
                   <Button className="w-full bg-cyan-600 hover:bg-cyan-700 text-white py-3 text-lg font-sans">
-                    Schedule My Consultation
+                    Submit
                   </Button>
                 </form>
               </CardContent>
@@ -259,11 +132,11 @@ export default function ConsultationPage() {
                     </div>
                     <div>
                       <h3 className="font-serif font-bold text-gray-900 mb-1">
-                        Comprehensive Assessment
+                        Career Assessment
                       </h3>
                       <p className="text-gray-600 font-sans text-sm">
-                        We'll review your current financial situation,
-                        investment goals, and risk tolerance.
+                        We'll review your skills, experience, and career goals
+                        to understand your ideal job fit.
                       </p>
                     </div>
                   </div>
@@ -273,11 +146,11 @@ export default function ConsultationPage() {
                     </div>
                     <div>
                       <h3 className="font-serif font-bold text-gray-900 mb-1">
-                        Personalized Strategy
+                        Personalized Job Strategy
                       </h3>
                       <p className="text-gray-600 font-sans text-sm">
-                        Receive tailored investment recommendations based on
-                        your unique circumstances.
+                        Receive tailored guidance on job opportunities, resume
+                        optimization, and interview preparation.
                       </p>
                     </div>
                   </div>
@@ -291,7 +164,7 @@ export default function ConsultationPage() {
                       </h3>
                       <p className="text-gray-600 font-sans text-sm">
                         This consultation is completely free with no commitment
-                        required.
+                        required — your career goals come first.
                       </p>
                     </div>
                   </div>
@@ -326,7 +199,7 @@ export default function ConsultationPage() {
                         Email
                       </p>
                       <p className="text-gray-600 font-sans">
-                        consultation@pmsinvestment.com
+                        auraglobalrec@gmail.com
                       </p>
                     </div>
                   </div>
@@ -339,7 +212,8 @@ export default function ConsultationPage() {
                         Office
                       </p>
                       <p className="text-gray-600 font-sans">
-                        Nariman Point, Mumbai 400021
+                        Near Genral Hospital, Chungi Amar Sidhu, Lahore,
+                        Pakistan
                       </p>
                     </div>
                   </div>
@@ -352,7 +226,7 @@ export default function ConsultationPage() {
                         Hours
                       </p>
                       <p className="text-gray-600 font-sans">
-                        Mon-Fri: 9 AM - 7 PM
+                        Mon-Fri: 9 AM - 10 PM
                       </p>
                     </div>
                   </div>
@@ -378,10 +252,10 @@ export default function ConsultationPage() {
                       </div>
                       <div>
                         <div className="text-2xl font-serif font-black text-[rgb(51,72,102)]">
-                          ₹500Cr+
+                          1000+
                         </div>
                         <div className="text-sm text-gray-600 font-sans">
-                          Assets Managed
+                          Successful Placements
                         </div>
                       </div>
                       <div>
@@ -389,15 +263,15 @@ export default function ConsultationPage() {
                           200+
                         </div>
                         <div className="text-sm text-gray-600 font-sans">
-                          Happy Clients
+                          Satisfied Clients
                         </div>
                       </div>
                       <div>
                         <div className="text-2xl font-serif font-black text-[rgb(51,72,102)]">
-                          15.2%
+                          95%
                         </div>
                         <div className="text-sm text-gray-600 font-sans">
-                          Avg. Returns
+                          Client Satisfaction Rate
                         </div>
                       </div>
                     </div>
@@ -433,18 +307,7 @@ export default function ConsultationPage() {
                 </p>
               </CardContent>
             </Card>
-            <Card className="border-0 shadow-lg">
-              <CardContent className="p-6">
-                <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                  What should I bring to the consultation?
-                </h3>
-                <p className="text-gray-600 font-sans">
-                  Please bring recent investment statements, tax returns,
-                  insurance policies, and any financial documents that provide a
-                  complete picture of your current situation.
-                </p>
-              </CardContent>
-            </Card>
+
             <Card className="border-0 shadow-lg">
               <CardContent className="p-6">
                 <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
@@ -486,43 +349,7 @@ export default function ConsultationPage() {
                 complete transparency, and unwavering trust.
               </p>
             </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link
-                    href="/services/portfolio-management"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/wealth-planning"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/risk-assessment"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/tax-optimization"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
+
             <div>
               <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400 font-sans">
@@ -542,17 +369,10 @@ export default function ConsultationPage() {
                     Our Team
                   </Link>
                 </li>
+
                 <li>
                   <Link
-                    href="/contact"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
+                    href="/consultation"
                     className="hover:text-[rgb(246,202,100)] transition-colors"
                   >
                     Contact
@@ -564,11 +384,50 @@ export default function ConsultationPage() {
               <h4 className="text-lg font-serif font-bold mb-4">
                 Contact Info
               </h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info.auraglobalrec@gmail.com</p>
-                <p>📞 +92 310 0009574</p>
-                <p>
-                  📍 Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+              <div className="space-y-4 font-sans">
+                {/* Email */}
+                <p className="text-lg font-semibold text-white bg-cyan-600 rounded-md px-4 py-3 inline-block hover:bg-cyan-700 transition duration-300 shadow-md">
+                  📧{" "}
+                  <a
+                    href="mailto:info.auraglobalrec@gmail.com"
+                    className="underline"
+                  >
+                    info.auraglobalrec@gmail.com
+                  </a>
+                </p>
+
+                {/* Phone / Dialpad */}
+                <p className="text-lg font-semibold text-white bg-blue-500 rounded-md px-4 py-3 inline-block hover:bg-blue-600 transition duration-300 shadow-md">
+                  📞{" "}
+                  <a href="tel:+923100009574" className="underline">
+                    +92 310 0009574
+                  </a>
+                </p>
+
+                {/* WhatsApp */}
+                <p className="text-lg font-semibold text-white bg-teal-500 rounded-md px-4 py-3 inline-block hover:bg-teal-600 transition duration-300 shadow-md">
+                  💬{" "}
+                  <a
+                    href="https://wa.me/923100009574?text=Hi,%20I%20am%20interested%20in%20job%20consultancy%20services"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </p>
+
+                {/* Location */}
+                <p className="text-lg font-semibold text-white bg-blue-400 rounded-md px-4 py-3 inline-block hover:bg-blue-500 transition duration-300 shadow-md">
+                  📍{" "}
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=31.5204,74.3587"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+                  </a>
                 </p>
               </div>
             </div>

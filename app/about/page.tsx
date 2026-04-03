@@ -16,13 +16,13 @@ export default function AboutPage() {
             <h1 className="text-5xl md:text-6xl font-serif font-black text-gray-900 mb-6">
               About{" "}
               <span className="text-[rgb(51,72,102)]">
-                PMS Investment Services
+                Aura Global Recruitment
               </span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto font-sans">
-              Two decades of excellence in portfolio management, built on trust,
-              expertise, and unwavering commitment to our clients' financial
-              success.
+              A Better Career for a Brighter Future. We connect world-class
+              companies with top-tier professionals. Our mission is to guide
+              your talent toward its true destination.
             </p>
           </div>
         </div>
@@ -37,25 +37,25 @@ export default function AboutPage() {
                 Our Story
               </h2>
               <p className="text-lg text-gray-600 mb-6 font-sans leading-relaxed">
-                Founded in 2004, PMS Investment Services began with a simple yet
-                powerful vision: to democratize sophisticated investment
-                management for discerning investors. What started as a boutique
-                firm serving a select group of high-net-worth individuals has
-                evolved into one of India's most trusted portfolio management
-                companies.
+                AGR Services began with a simple yet powerful vision: to connect
+                the right talent with the right opportunities. What started as a
+                boutique agency serving a select group of clients has evolved
+                into a trusted recruitment partner for businesses across
+                industries. Our journey has been defined by successful
+                placements, strong ethical standards, and a relentless focus on
+                client and candidate success.
               </p>
               <p className="text-lg text-gray-600 mb-6 font-sans leading-relaxed">
-                Our journey has been marked by consistent performance,
-                unwavering ethical standards, and an relentless focus on client
-                success. Through market cycles, economic uncertainties, and
-                changing investment landscapes, we have remained steadfast in
-                our commitment to delivering exceptional results.
+                Through changing job markets, evolving industry demands, and
+                economic shifts, we have remained committed to delivering
+                reliable and effective hiring solutions. Today, we have
+                supported hundreds of organizations and helped countless
+                professionals advance their careers.
               </p>
               <p className="text-lg text-gray-600 mb-8 font-sans leading-relaxed">
-                Today, we manage over ₹500 crores in assets for more than 200
-                satisfied clients, each receiving personalized attention and
-                customized investment strategies designed to meet their unique
-                financial goals.
+                Every client we serve receives personalized attention and
+                tailored recruitment strategies designed to meet their unique
+                hiring needs.
               </p>
             </div>
             <div className="relative">
@@ -93,9 +93,9 @@ export default function AboutPage() {
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 font-sans text-center">
-                  We operate with complete transparency, putting our clients'
-                  interests first in every decision and maintaining the highest
-                  ethical standards.
+                  We uphold the highest standards of honesty and transparency in
+                  every interaction, building trust with both clients and
+                  candidates.
                 </p>
               </CardContent>
             </Card>
@@ -111,9 +111,9 @@ export default function AboutPage() {
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 font-sans text-center">
-                  We strive for excellence in everything we do, from investment
-                  research to client service, continuously raising the bar for
-                  performance.
+                  We strive for excellence in every placement, combining
+                  industry expertise with a commitment to delivering
+                  high-quality results.
                 </p>
               </CardContent>
             </Card>
@@ -129,9 +129,9 @@ export default function AboutPage() {
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 font-sans text-center">
-                  Every strategy, every decision, and every action is designed
-                  with our clients' long-term financial success as the primary
-                  objective.
+                  We prioritize our clients’ needs by providing tailored
+                  recruitment solutions and dedicated support to help them
+                  achieve their hiring goals.
                 </p>
               </CardContent>
             </Card>
@@ -147,8 +147,9 @@ export default function AboutPage() {
               Leadership Team
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              Meet the experienced professionals who guide our investment
-              strategies and client relationships.
+              Meet the experienced professionals who drive our recruitment
+              strategies and build strong relationships with both clients and
+              candidates.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -160,15 +161,17 @@ export default function AboutPage() {
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">
-                  Rajesh Mehta
+                  Muhammad Taha
                 </h3>
                 <p className="text-[rgb(51,72,102)] font-sans mb-4">
                   Founder & CEO
                 </p>
                 <p className="text-gray-600 font-sans text-sm">
-                  25+ years in investment management. Former VP at Goldman
-                  Sachs. CFA charterholder with expertise in equity research and
-                  portfolio construction.
+                  Experienced recruitment leader with a strong track record in
+                  talent acquisition and workforce solutions. Specializes in
+                  building high-performing teams, strategic hiring, and
+                  connecting top talent with the right opportunities across
+                  industries.
                 </p>
               </CardContent>
             </Card>
@@ -181,15 +184,16 @@ export default function AboutPage() {
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">
-                  Priya Sharma
+                  Muhammad Talha
                 </h3>
                 <p className="text-[rgb(51,72,102)] font-sans mb-4">
                   Chief Investment Officer
                 </p>
                 <p className="text-gray-600 font-sans text-sm">
-                  20+ years in asset management. Former fund manager at HDFC
-                  AMC. Specializes in risk management and alternative
-                  investments.
+                  Over 20 years of experience in recruitment and talent
+                  strategy. Expert in workforce planning, candidate assessment,
+                  and delivering efficient hiring solutions tailored to
+                  organizational needs.
                 </p>
               </CardContent>
             </Card>
@@ -202,15 +206,16 @@ export default function AboutPage() {
                   className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                 />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">
-                  Amit Kumar
+                  Muhammad Arif
                 </h3>
                 <p className="text-[rgb(51,72,102)] font-sans mb-4">
-                  Head of Research
+                  Head of Consultancy
                 </p>
                 <p className="text-gray-600 font-sans text-sm">
-                  15+ years in equity research. Former analyst at Morgan
-                  Stanley. Expert in fundamental analysis and sector rotation
-                  strategies.
+                  Over 10 years of experience in recruitment consultancy and
+                  talent advisory. Specializes in workforce planning, career
+                  guidance, and helping organizations align hiring strategies
+                  with business objectives.
                 </p>
               </CardContent>
             </Card>
@@ -223,11 +228,11 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Our Investment Approach
+              Our Recruitment Approach
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              A disciplined, research-driven methodology that has delivered
-              consistent results across market cycles.
+              A structured, insight-driven methodology designed to deliver
+              consistent hiring success across industries.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -237,12 +242,12 @@ export default function AboutPage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Rigorous Research Process
+                      Rigorous Candidate Screening
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      Our investment decisions are backed by comprehensive
-                      fundamental analysis, technical research, and
-                      macroeconomic insights.
+                      Our hiring decisions are backed by thorough candidate
+                      evaluation, skills assessment, and role-specific analysis
+                      to ensure the best fit.
                     </p>
                   </div>
                 </div>
@@ -250,11 +255,12 @@ export default function AboutPage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Risk-Adjusted Returns
+                      Quality-Focused Hiring
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      We focus on generating superior risk-adjusted returns
-                      rather than chasing short-term performance.
+                      We prioritize long-term value by connecting organizations
+                      with candidates who align with both skill requirements and
+                      company culture.
                     </p>
                   </div>
                 </div>
@@ -262,11 +268,12 @@ export default function AboutPage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Active Portfolio Management
+                      Active Talent Management
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      Continuous monitoring and rebalancing to adapt to changing
-                      market conditions and opportunities.
+                      Continuous engagement with talent pools and proactive
+                      sourcing to adapt to evolving hiring needs and market
+                      trends.
                     </p>
                   </div>
                 </div>
@@ -274,11 +281,12 @@ export default function AboutPage() {
                   <CheckCircle className="h-6 w-6 text-[rgb(51,72,102)] mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                      Long-term Perspective
+                      Long-term Partnerships
                     </h3>
                     <p className="text-gray-600 font-sans">
-                      We invest with a long-term horizon, focusing on
-                      sustainable wealth creation over market cycles.
+                      We build lasting relationships with clients and
+                      candidates, focusing on sustainable growth and career
+                      development beyond just placements.
                     </p>
                   </div>
                 </div>
@@ -303,8 +311,8 @@ export default function AboutPage() {
               Our Track Record
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              Numbers that speak to our commitment to excellence and client
-              success.
+              Results that reflect our commitment to successful hiring and
+              long-term partnerships.
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -316,10 +324,10 @@ export default function AboutPage() {
             </div>
             <div className="text-center">
               <div className="text-4xl font-serif font-black text-[rgb(51,72,102)] mb-2">
-                ₹500Cr+
+                1000+
               </div>
               <div className="text-gray-600 font-sans">
-                Assets Under Management
+                Successful Placements
               </div>
             </div>
             <div className="text-center">
@@ -330,10 +338,10 @@ export default function AboutPage() {
             </div>
             <div className="text-center">
               <div className="text-4xl font-serif font-black text-[rgb(51,72,102)] mb-2">
-                15.2%
+                95%
               </div>
               <div className="text-gray-600 font-sans">
-                Average Annual Returns
+                Client Satisfaction Rate
               </div>
             </div>
           </div>
@@ -341,19 +349,19 @@ export default function AboutPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-cyan-600">
+      <section className="py-20 bg-[rgb(246,202,100)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">
-            Ready to Partner with Us?
+          <h2 className="text-4xl font-serif font-black text-black mb-4">
+            Ready to Elevate Your Hiring?
           </h2>
-          <p className="text-xl text-cyan-100 mb-8 font-sans">
-            Join our family of successful investors and experience the
-            difference that professional portfolio management can make.
+          <p className="text-xl text-black mb-8 font-sans">
+            Partner with our recruitment consultancy to attract top talent and
+            streamline your hiring process with tailored, expert solutions.
           </p>
           <Link href="/consultation">
             <Button
               size="lg"
-              className="bg-white text-[rgb(51,72,102)] hover:bg-gray-100 px-8 py-4 text-lg font-sans"
+              className="bg-black text-white hover:bg-gray-100 hover:text-black px-8 py-4 text-lg font-sans"
             >
               Schedule a Consultation
             </Button>
@@ -374,43 +382,7 @@ export default function AboutPage() {
                 complete transparency, and unwavering trust.
               </p>
             </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link
-                    href="/services/portfolio-management"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/wealth-planning"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/risk-assessment"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/tax-optimization"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
+
             <div>
               <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400 font-sans">
@@ -430,17 +402,10 @@ export default function AboutPage() {
                     Our Team
                   </Link>
                 </li>
+
                 <li>
                   <Link
-                    href="/contact"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
+                    href="/consultation"
                     className="hover:text-[rgb(246,202,100)] transition-colors"
                   >
                     Contact
@@ -452,11 +417,50 @@ export default function AboutPage() {
               <h4 className="text-lg font-serif font-bold mb-4">
                 Contact Info
               </h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info.auraglobalrec@gmail.com</p>
-                <p>📞 +92 310 0009574</p>
-                <p>
-                  📍 Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+              <div className="space-y-4 font-sans">
+                {/* Email */}
+                <p className="text-lg font-semibold text-white bg-cyan-600 rounded-md px-4 py-3 inline-block hover:bg-cyan-700 transition duration-300 shadow-md">
+                  📧{" "}
+                  <a
+                    href="mailto:info.auraglobalrec@gmail.com"
+                    className="underline"
+                  >
+                    info.auraglobalrec@gmail.com
+                  </a>
+                </p>
+
+                {/* Phone / Dialpad */}
+                <p className="text-lg font-semibold text-white bg-blue-500 rounded-md px-4 py-3 inline-block hover:bg-blue-600 transition duration-300 shadow-md">
+                  📞{" "}
+                  <a href="tel:+923100009574" className="underline">
+                    +92 310 0009574
+                  </a>
+                </p>
+
+                {/* WhatsApp */}
+                <p className="text-lg font-semibold text-white bg-teal-500 rounded-md px-4 py-3 inline-block hover:bg-teal-600 transition duration-300 shadow-md">
+                  💬{" "}
+                  <a
+                    href="https://wa.me/923100009574?text=Hi,%20I%20am%20interested%20in%20job%20consultancy%20services"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </p>
+
+                {/* Location */}
+                <p className="text-lg font-semibold text-white bg-blue-400 rounded-md px-4 py-3 inline-block hover:bg-blue-500 transition duration-300 shadow-md">
+                  📍{" "}
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=31.5204,74.3587"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+                  </a>
                 </p>
               </div>
             </div>

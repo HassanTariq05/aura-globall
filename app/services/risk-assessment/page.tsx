@@ -36,7 +36,7 @@ export default function RiskAssessmentPage() {
                 comfort level with market volatility.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button
                     size="lg"
                     className="bg-cyan-600 hover:bg-cyan-700 text-white px-8 py-4 text-lg"
@@ -45,7 +45,7 @@ export default function RiskAssessmentPage() {
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </Link>
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button
                     size="lg"
                     variant="outline"
@@ -370,7 +370,7 @@ export default function RiskAssessmentPage() {
             strategy today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact">
+            <Link href="/consultation">
               <Button
                 size="lg"
                 className="bg-white text-[rgb(51,72,102)] hover:bg-gray-100 px-8 py-4 text-lg"
@@ -466,7 +466,7 @@ export default function RiskAssessmentPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/contact" className="hover:text-white">
+                  <Link href="/consultation" className="hover:text-white">
                     Contact
                   </Link>
                 </li>

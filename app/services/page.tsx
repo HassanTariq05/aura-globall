@@ -10,6 +10,7 @@ import {
   CheckCircle,
   Target,
   PieChart,
+  Badge,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -17,9 +18,9 @@ export default function ServicesPage() {
   const services = [
     {
       slug: "portfolio-management",
-      title: "Portfolio Management",
+      title: "Passport Assistance",
       description:
-        "Professional investment management tailored to your financial goals and risk tolerance.",
+        "We guide you through the entire passport application process, ensuring all documents are complete and submitted correctly for a hassle-free experience.",
       icon: PieChart,
       color: "cyan",
       features: [
@@ -33,9 +34,9 @@ export default function ServicesPage() {
     },
     {
       slug: "wealth-planning",
-      title: "Wealth Planning",
+      title: "Visa Processing",
       description:
-        "Comprehensive financial planning to help you build and preserve wealth over the long term.",
+        "Expert support for visa documentation, submission, and tracking, helping you secure your work or travel visa smoothly and on time.",
       icon: Target,
       color: "amber",
       features: [
@@ -49,9 +50,9 @@ export default function ServicesPage() {
     },
     {
       slug: "risk-assessment",
-      title: "Risk Assessment",
+      title: "Sponsorship & Protector Charges",
       description:
-        "Thorough analysis of your risk profile to optimize your investment strategy.",
+        "Transparent handling of sponsorship and protector requirements, ensuring compliance with legal and employer obligations.",
       icon: Shield,
       color: "cyan",
       features: [
@@ -65,10 +66,42 @@ export default function ServicesPage() {
     },
     {
       slug: "tax-optimization",
-      title: "Tax Optimization",
+      title: "Job Consultancy",
       description:
-        "Strategic tax planning to maximize your after-tax returns and minimize tax liability.",
+        "Personalized career guidance, job matching, and placement services to connect you with the right opportunities locally and abroad.",
       icon: Calculator,
+      color: "amber",
+      features: [
+        "Tax-Loss Harvesting",
+        "Asset Location",
+        "Tax-Efficient Investing",
+        "Compliance Support",
+      ],
+      minInvestment: "₹15 Lakhs",
+      managementFee: "0.5% - 1.0%",
+    },
+    {
+      slug: "tax-optimization2",
+      title: "Overseas Recruitment Support",
+      description:
+        "Assistance for candidates seeking jobs abroad, including documentation, compliance guidance, and placement support.",
+      icon: Badge,
+      color: "amber",
+      features: [
+        "Tax-Loss Harvesting",
+        "Asset Location",
+        "Tax-Efficient Investing",
+        "Compliance Support",
+      ],
+      minInvestment: "₹15 Lakhs",
+      managementFee: "0.5% - 1.0%",
+    },
+    {
+      slug: "tax-optimization3",
+      title: "Employer Advisory Services",
+      description:
+        "Helping organizations design effective recruitment strategies, onboarding processes, and workforce planning.",
+      icon: Target,
       color: "amber",
       features: [
         "Tax-Loss Harvesting",
@@ -93,9 +126,9 @@ export default function ServicesPage() {
               Our <span className="text-[rgb(51,72,102)]">Services</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto font-sans">
-              Comprehensive investment and wealth management services designed
-              to help you achieve your financial goals with confidence and peace
-              of mind.
+              Comprehensive career guidance and job placement services designed
+              to help you achieve your professional goals with confidence and
+              peace of mind.
             </p>
           </div>
         </div>
@@ -136,53 +169,6 @@ export default function ServicesPage() {
                       {service.description}
                     </p>
                   </CardHeader>
-                  <CardContent className="space-y-6">
-                    <div className="space-y-3">
-                      <h4 className="font-serif font-bold text-gray-900">
-                        Key Features:
-                      </h4>
-                      <ul className="space-y-2">
-                        {service.features.map((feature) => (
-                          <li
-                            key={feature}
-                            className="flex items-center font-sans text-gray-600"
-                          >
-                            <CheckCircle className="h-4 w-4 text-[rgb(51,72,102)] mr-3 flex-shrink-0" />
-                            {feature}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div className="grid grid-cols-2 gap-4 pt-4 border-t border-gray-200">
-                      <div>
-                        <p className="text-sm text-gray-500 font-sans">
-                          Minimum Investment
-                        </p>
-                        <p className="font-serif font-bold text-gray-900">
-                          {service.minInvestment}
-                        </p>
-                      </div>
-                      <div>
-                        <p className="text-sm text-gray-500 font-sans">
-                          Fee Structure
-                        </p>
-                        <p className="font-serif font-bold text-gray-900">
-                          {service.managementFee}
-                        </p>
-                      </div>
-                    </div>
-
-                    <Link href={`/services/${service.slug}`}>
-                      <Button
-                        className={`w-full ${borderColor} ${textColor} hover:bg-cyan-50 bg-transparent`}
-                        variant="outline"
-                      >
-                        Learn More
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </Button>
-                    </Link>
-                  </CardContent>
                 </Card>
               );
             })}
@@ -191,15 +177,16 @@ export default function ServicesPage() {
       </section>
 
       {/* Why Choose Our Services */}
+      {/* Why Choose Our Services */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Why Choose Our Services?
+              Why Choose Our Recruitment Services?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              We combine decades of experience with cutting-edge technology to
-              deliver exceptional results.
+              We combine years of recruitment expertise with personalized
+              solutions to connect top talent with the right opportunities.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -210,8 +197,8 @@ export default function ServicesPage() {
                   Proven Track Record
                 </h3>
                 <p className="text-gray-600 font-sans">
-                  Over 20 years of consistent outperformance with average annual
-                  returns of 15.2%
+                  Successfully placed hundreds of candidates across industries,
+                  building long-term relationships with clients and talent.
                 </p>
               </CardContent>
             </Card>
@@ -223,8 +210,8 @@ export default function ServicesPage() {
                   Personalized Approach
                 </h3>
                 <p className="text-gray-600 font-sans">
-                  Dedicated relationship managers and customized strategies for
-                  each client's unique needs
+                  Tailored recruitment strategies to match candidate skills with
+                  your company’s unique hiring needs.
                 </p>
               </CardContent>
             </Card>
@@ -233,11 +220,11 @@ export default function ServicesPage() {
               <CardContent className="pt-8 pb-8">
                 <Shield className="h-16 w-16 text-[rgb(51,72,102)] mx-auto mb-4" />
                 <h3 className="text-xl font-serif font-bold text-gray-900 mb-2">
-                  Regulatory Compliance
+                  Compliance & Transparency
                 </h3>
                 <p className="text-gray-600 font-sans">
-                  SEBI registered and fully compliant with all regulatory
-                  requirements for your peace of mind
+                  We follow all legal and regulatory requirements for hiring,
+                  ensuring safe, ethical, and transparent recruitment processes.
                 </p>
               </CardContent>
             </Card>
@@ -245,104 +232,27 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Process Overview */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif font-black text-gray-900 mb-4">
-              Our Process
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-sans">
-              A systematic approach to understanding your needs and delivering
-              exceptional results.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                1
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Discovery
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Understand your financial goals, risk tolerance, and investment
-                preferences through detailed consultation.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                2
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Strategy
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Develop a customized investment strategy and financial plan
-                tailored to your specific needs.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                3
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Implementation
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Execute the strategy with careful attention to timing,
-                allocation, and risk management.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-cyan-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-serif font-black">
-                4
-              </div>
-              <h3 className="text-lg font-serif font-bold text-gray-900 mb-2">
-                Monitoring
-              </h3>
-              <p className="text-gray-600 font-sans">
-                Continuous monitoring, regular reviews, and adjustments to
-                ensure optimal performance.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
+      {/* Call to Action */}
       {/* CTA Section */}
-      <section className="py-20 bg-cyan-600">
+      <section className="py-20 bg-[rgb(246,202,100)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-serif font-black text-white mb-4">
-            Ready to Get Started?
+          <h2 className="text-4xl font-serif font-black text-black mb-4">
+            Ready to Elevate Your Hiring?
           </h2>
-          <p className="text-xl text-cyan-100 mb-8 font-sans">
-            Schedule a consultation to discuss which services are right for your
-            investment goals.
+          <p className="text-xl text-black mb-8 font-sans">
+            Partner with our recruitment consultancy to attract top talent and
+            streamline your hiring process with tailored, expert solutions.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/consultation">
-              <Button
-                size="lg"
-                className="bg-white text-[rgb(51,72,102)] hover:bg-gray-100 px-8 py-4 text-lg font-sans"
-              >
-                Schedule Consultation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </Link>
-            <Link href="/pricing">
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-white text-white hover:bg-white hover:text-[rgb(51,72,102)] px-8 py-4 text-lg font-sans bg-transparent"
-              >
-                View Pricing
-              </Button>
-            </Link>
-          </div>
+          <Link href="/consultation">
+            <Button
+              size="lg"
+              className="bg-black text-white hover:bg-gray-100 hover:text-black px-8 py-4 text-lg font-sans"
+            >
+              Schedule a Consultation
+            </Button>
+          </Link>
         </div>
       </section>
-
       {/* Footer */}
       <footer className="bg-gray-900 text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -356,43 +266,7 @@ export default function ServicesPage() {
                 complete transparency, and unwavering trust.
               </p>
             </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link
-                    href="/services/portfolio-management"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/wealth-planning"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/risk-assessment"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/tax-optimization"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
+
             <div>
               <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400 font-sans">
@@ -412,17 +286,10 @@ export default function ServicesPage() {
                     Our Team
                   </Link>
                 </li>
+
                 <li>
                   <Link
-                    href="/contact"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
+                    href="/consultation"
                     className="hover:text-[rgb(246,202,100)] transition-colors"
                   >
                     Contact
@@ -434,11 +301,50 @@ export default function ServicesPage() {
               <h4 className="text-lg font-serif font-bold mb-4">
                 Contact Info
               </h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info.auraglobalrec@gmail.com</p>
-                <p>📞 +92 310 0009574</p>
-                <p>
-                  📍 Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+              <div className="space-y-4 font-sans">
+                {/* Email */}
+                <p className="text-lg font-semibold text-white bg-cyan-600 rounded-md px-4 py-3 inline-block hover:bg-cyan-700 transition duration-300 shadow-md">
+                  📧{" "}
+                  <a
+                    href="mailto:info.auraglobalrec@gmail.com"
+                    className="underline"
+                  >
+                    info.auraglobalrec@gmail.com
+                  </a>
+                </p>
+
+                {/* Phone / Dialpad */}
+                <p className="text-lg font-semibold text-white bg-blue-500 rounded-md px-4 py-3 inline-block hover:bg-blue-600 transition duration-300 shadow-md">
+                  📞{" "}
+                  <a href="tel:+923100009574" className="underline">
+                    +92 310 0009574
+                  </a>
+                </p>
+
+                {/* WhatsApp */}
+                <p className="text-lg font-semibold text-white bg-teal-500 rounded-md px-4 py-3 inline-block hover:bg-teal-600 transition duration-300 shadow-md">
+                  💬{" "}
+                  <a
+                    href="https://wa.me/923100009574?text=Hi,%20I%20am%20interested%20in%20job%20consultancy%20services"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </p>
+
+                {/* Location */}
+                <p className="text-lg font-semibold text-white bg-blue-400 rounded-md px-4 py-3 inline-block hover:bg-blue-500 transition duration-300 shadow-md">
+                  📍{" "}
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=31.5204,74.3587"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+                  </a>
                 </p>
               </div>
             </div>

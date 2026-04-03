@@ -35,7 +35,7 @@ export default function PortfolioManagementPage() {
                 handle the complexities while you focus on what matters most.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button
                     size="lg"
                     className="bg-cyan-600 hover:bg-cyan-700 text-white px-8 py-4 text-lg"
@@ -349,7 +349,7 @@ export default function PortfolioManagementPage() {
                     Email support
                   </li>
                 </ul>
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button className="w-full mt-6 bg-cyan-600 hover:bg-cyan-700">
                     Get Started
                   </Button>
@@ -392,7 +392,7 @@ export default function PortfolioManagementPage() {
                     Priority support
                   </li>
                 </ul>
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button className="w-full mt-6 bg-cyan-600 hover:bg-cyan-700">
                     Get Started
                   </Button>
@@ -432,7 +432,7 @@ export default function PortfolioManagementPage() {
                     24/7 support
                   </li>
                 </ul>
-                <Link href="/contact">
+                <Link href="/consultation">
                   <Button className="w-full mt-6 bg-cyan-600 hover:bg-cyan-700">
                     Get Started
                   </Button>
@@ -453,7 +453,7 @@ export default function PortfolioManagementPage() {
             Schedule a consultation to discuss your investment goals and learn
             how our portfolio management can help you achieve them.
           </p>
-          <Link href="/contact">
+          <Link href="/consultation">
             <Button
               size="lg"
               className="bg-white text-[rgb(51,72,102)] hover:bg-gray-100 px-8 py-4 text-lg font-sans"
@@ -478,43 +478,7 @@ export default function PortfolioManagementPage() {
                 complete transparency, and unwavering trust.
               </p>
             </div>
-            <div>
-              <h4 className="text-lg font-serif font-bold mb-4">Services</h4>
-              <ul className="space-y-2 text-gray-400 font-sans">
-                <li>
-                  <Link
-                    href="/services/portfolio-management"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Portfolio Management
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/wealth-planning"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Wealth Planning
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/risk-assessment"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Risk Assessment
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/services/tax-optimization"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Tax Optimization
-                  </Link>
-                </li>
-              </ul>
-            </div>
+
             <div>
               <h4 className="text-lg font-serif font-bold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400 font-sans">
@@ -534,17 +498,10 @@ export default function PortfolioManagementPage() {
                     Our Team
                   </Link>
                 </li>
+
                 <li>
                   <Link
-                    href="/contact"
-                    className="hover:text-[rgb(246,202,100)] transition-colors"
-                  >
-                    Careers
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
+                    href="/consultation"
                     className="hover:text-[rgb(246,202,100)] transition-colors"
                   >
                     Contact
@@ -556,11 +513,50 @@ export default function PortfolioManagementPage() {
               <h4 className="text-lg font-serif font-bold mb-4">
                 Contact Info
               </h4>
-              <div className="space-y-2 text-gray-400 font-sans">
-                <p>📧 info.auraglobalrec@gmail.com</p>
-                <p>📞 +92 310 0009574</p>
-                <p>
-                  📍 Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+              <div className="space-y-4 font-sans">
+                {/* Email */}
+                <p className="text-lg font-semibold text-white bg-cyan-600 rounded-md px-4 py-3 inline-block hover:bg-cyan-700 transition duration-300 shadow-md">
+                  📧{" "}
+                  <a
+                    href="mailto:info.auraglobalrec@gmail.com"
+                    className="underline"
+                  >
+                    info.auraglobalrec@gmail.com
+                  </a>
+                </p>
+
+                {/* Phone / Dialpad */}
+                <p className="text-lg font-semibold text-white bg-blue-500 rounded-md px-4 py-3 inline-block hover:bg-blue-600 transition duration-300 shadow-md">
+                  📞{" "}
+                  <a href="tel:+923100009574" className="underline">
+                    +92 310 0009574
+                  </a>
+                </p>
+
+                {/* WhatsApp */}
+                <p className="text-lg font-semibold text-white bg-teal-500 rounded-md px-4 py-3 inline-block hover:bg-teal-600 transition duration-300 shadow-md">
+                  💬{" "}
+                  <a
+                    href="https://wa.me/923100009574?text=Hi,%20I%20am%20interested%20in%20job%20consultancy%20services"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </p>
+
+                {/* Location */}
+                <p className="text-lg font-semibold text-white bg-blue-400 rounded-md px-4 py-3 inline-block hover:bg-blue-500 transition duration-300 shadow-md">
+                  📍{" "}
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=31.5204,74.3587"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Near General Hospital, Chungi Amar Sidhu, Lahore, Pakistan
+                  </a>
                 </p>
               </div>
             </div>

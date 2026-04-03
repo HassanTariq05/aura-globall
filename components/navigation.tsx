@@ -45,26 +45,9 @@ export default function Navigation() {
                 >
                   Services
                 </Link>
+
                 <Link
-                  href="/blog"
-                  className="text-gray-600 hover:text-[rgb(51,72,102)] px-3 py-2 text-sm font-medium transition-colors"
-                >
-                  Blog
-                </Link>
-                <Link
-                  href="/testimonials"
-                  className="text-gray-600 hover:text-[rgb(51,72,102)] px-3 py-2 text-sm font-medium transition-colors"
-                >
-                  Testimonials
-                </Link>
-                <Link
-                  href="/pricing"
-                  className="text-gray-600 hover:text-[rgb(51,72,102)] px-3 py-2 text-sm font-medium transition-colors"
-                >
-                  Pricing
-                </Link>
-                <Link
-                  href="/contact"
+                  href="/consultation"
                   className="text-gray-600 hover:text-[rgb(51,72,102)] px-3 py-2 text-sm font-medium transition-colors"
                 >
                   Contact
@@ -138,7 +121,7 @@ export default function Navigation() {
                 Pricing
               </Link>
               <Link
-                href="/contact"
+                href="/consultation"
                 className="block px-3 py-2 text-base font-medium text-gray-600 hover:text-[rgb(51,72,102)]"
                 onClick={() => setIsMenuOpen(false)}
               >
